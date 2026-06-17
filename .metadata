@@ -1,0 +1,26 @@
+# This file tracks properties of this Flutter project.
+version:
+  revision: manual-roboroute-scaffold
+  channel: stable
+
+project_type: app
+
+migration:
+  platforms:
+    - platform: root
+      create_revision: manual-roboroute-scaffold
+      base_revision: manual-roboroute-scaffold
+    - platform: linux
+      create_revision: manual-roboroute-scaffold
+      base_revision: manual-roboroute-scaffold
+    - platform: macos
+      create_revision: manual-roboroute-scaffold
+      base_revision: manual-roboroute-scaffold
+    - platform: windows
+      create_revision: manual-roboroute-scaffold
+      base_revision: manual-roboroute-scaffold
+
+unmanaged_files:
+  - "lib/main.dart"
+  - "ios/Runner.xcodeproj/project.pbxproj"
+
