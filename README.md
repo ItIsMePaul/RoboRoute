@@ -145,4 +145,4 @@ RoboRoute is a portfolio-quality prototype with working desktop UI, scenario edi
 
 ## License
 
-No license file is currently present. Add a `LICENSE` file before publishing if you want to define reuse terms.
+RoboRoute is available under the [MIT License](LICENSE).
